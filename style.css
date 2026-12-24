@@ -1,0 +1,25 @@
+:root { color-scheme: light; --bg:#f1f6f3; --card:#fff; --text:#102f27; --accent:#0b6e58; --on:#fff; --line:#bfd2ca; --tag:#ffd84d; --tagtext:#2b2300; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --bg:#0d1c17; --card:#162a23; --text:#e6f2ed; --accent:#5fd0b0; --on:#08251d; --line:#35544a; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 "Bricolage Grotesque", system-ui, sans-serif; }
+header, main { max-width:1040px; margin:auto; padding:20px; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; border-bottom:2px solid var(--line); }
+header strong { font-size:1.3rem; }
+main { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:48px; padding-top:48px; }
+h1 { font-size:clamp(2.2rem, 5vw, 3.4rem); line-height:1.05; margin:0 0 16px; }
+h2 { margin:0; }
+.tag { margin-top:32px; max-width:320px; padding:16px 20px; background:var(--tag); color:var(--tagtext); border-radius:4px; transform:rotate(-2deg); }
+.tag p { margin:0; }
+.tag b { font-size:1.8rem; }
+form { background:var(--card); border:1px solid var(--line); border-top:6px solid var(--accent); border-radius:8px; padding:24px; }
+label { display:block; margin-bottom:14px; font-weight:700; }
+input, select, button { width:100%; padding:11px; font:inherit; border-radius:6px; }
+input, select { margin-top:4px; border:1px solid var(--line); background:var(--card); color:var(--text); font-weight:400; }
+input:focus-visible, select:focus-visible, button:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+.row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+button { background:var(--accent); color:var(--on); border:0; font-weight:700; cursor:pointer; }
+button:hover { filter:brightness(1.1); }
+button:disabled { opacity:.6; cursor:wait; }
+.trap { position:absolute; left:-9999px; width:1px; }
