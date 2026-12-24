@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShelfSense demo request</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong>ShelfSense</strong><span>Demo project with a made-up product</span></header>
+<main>
+  <section>
+    <h1>Know what to pitch before your rep walks in</h1>
+    <p>ShelfSense suggests what to offer each shop, so consumer goods teams spend visits selling instead of guessing.</p>
+    <div class="tag">
+      <p>Example suggestion for a corner shop</p>
+      <b>Restock 1 L juice</b>
+      <p>Last ordered three weeks ago. Offer the 12-pack.</p>
+    </div>
+  </section>
+
+  <form id="leadForm">
+    <h2>Request a demo</h2>
+    <p class="note">This is a student demo. Please enter made-up details only.</p>
+    <label>Full name <input name="name" maxlength="80" required></label>
+    <label>Work email <input name="email" type="email" maxlength="100" required></label>
+    <label>Company <input name="company" maxlength="80" required></label>
+    <label>Job title <input name="title" maxlength="80" required></label>
+    <div class="row">
+      <label>Company size
+        <select name="size" required>
+          <option value="">Choose one</option>
+          <option>1-50</option><option>51-500</option><option>501-5000</option><option>5000+</option>
+        </select>
+      </label>
+      <label>Region
+        <select name="region" required>
+          <option value="">Choose one</option>
+          <option>India</option><option>Asia</option><option>Europe</option><option>LATAM</option>
+        </select>
+      </label>
+    </div>
+    <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">Request a demo</button>
+    <p id="status" role="status"></p>
+  </form>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
